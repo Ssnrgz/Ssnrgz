@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ssnrgz.github.io-22d3ee?style=for-the-badge&logo=githubpages&logoColor=060a12)](https://ssnrgz.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Ssnrgz-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ssnrgz)
-[![Email](https://img.shields.io/badge/Email-jen.je00%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jen.je00@gmail.com)
+[![Email](https://img.shields.io/badge/Email-svvlnrgz%40gmail.com-4f46e5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:svvlnrgz@gmail.com)
 
 </div>
 
