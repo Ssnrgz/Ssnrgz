@@ -25,11 +25,13 @@
 **Robotics, Perception & Systems**
 
 ![ROS 2](https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat-square&logo=ros&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Nav2](https://img.shields.io/badge/Nav2-1e3a8a?style=flat-square)
+![C++](https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PCL](https://img.shields.io/badge/PCL-0ea5e9?style=flat-square)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLOv11](https://img.shields.io/badge/YOLOv11-10b981?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
@@ -48,6 +50,7 @@
 
 | Project | Stack | Description (EN / TR) |
 | :--- | :--- | :--- |
+| [**racecar_tx2**](https://github.com/Ssnrgz/racecar_tx2) ([Demo ▶](https://www.youtube.com/shorts/8OzuCFO0N6Y) · [Docker](https://hub.docker.com/r/ssnrgz/racecar_tx2)) | `C++17` `ROS 2` `Nav2` `Docker` | 1/10 Ackermann F1TENTH autonomous stack on Jetson TX2: 4-sensor EKF, dual-map AMCL + Nav2, 2-lap stop & park mission. / Jetson TX2 üzerinde 4-sensörlü EKF, çift haritalı AMCL + Nav2 ve 2 turlu durak + park görevi. |
 | [**lidar_filter_node**](https://github.com/Ssnrgz/lidar_filter_node) | `C++` `ROS 2` `PCL` | Modular 3D LiDAR filtering node with tilt compensation, height-based ground/ceiling removal, ego-box, range filter, Voxel Grid & SOR. / Eğim telafisi, yükseklik bazlı zemin/tavan kesme, ego-box, menzil, Voxel Grid ve SOR içeren modüler 3B LiDAR filtre düğümü. |
 | [**yolov11_detection**](https://github.com/Ssnrgz/yolov11_detection) | `C++` `YOLOv11` | Real-time object detection pipeline in C++ for autonomous perception. / Otonom algılama için C++ tabanlı gerçek zamanlı YOLOv11 nesne tespiti. |
 | [**line_following**](https://github.com/Ssnrgz/line_following) | `Python` `OpenCV` | Vision-based lane/line following for mobile robots. / Mobil robotlar için görüntü işleme tabanlı çizgi takip algoritması. |
