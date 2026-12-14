@@ -57,14 +57,3 @@
 | [**color_following**](https://github.com/Ssnrgz/color_following) | `Python` `CV` | Color-space segmentation and autonomous target tracking. / Renk segmentasyonu ile otonom hedef takip sistemi. |
 | [**Duo_planner**](https://github.com/Ssnrgz/Duo_planner) | `HTML` `Firebase` | Serverless digital shared planner using Firebase REST API. / Firebase REST API tabanlı sunucusuz ortak dijital ajanda. |
 | [**react-projelerim**](https://github.com/Ssnrgz/react-projelerim) | `JavaScript` `React` | Collection of modern React frontend projects. / Modern React arayüz projeleri koleksiyonu. |
-
----
-
-### GitHub Overview
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ssnrgz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060a12&title_color=22d3ee&icon_color=10b981)](https://github.com/Ssnrgz)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ssnrgz&layout=compact&theme=tokyonight&hide_border=true&bg_color=060a12&title_color=22d3ee)](https://github.com/Ssnrgz)
-
-</div>
