@@ -2,9 +2,10 @@
 
 # Şevval Eymen Nergiz
 
-**Robotics • Autonomous Systems (ROS 2 & PCL) • Computer Vision • Software Engineering**
+**AI & Robotics Software Engineer • Autonomous Driving (ROS 1/2, Nav2, SLAM) • Sensor Fusion • Computer Vision**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ssnrgz.github.io-22d3ee?style=for-the-badge&logo=githubpages&logoColor=060a12)](https://ssnrgz.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sevval--eymen--nergiz-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sevval-eymen-nergiz)
 [![GitHub](https://img.shields.io/badge/GitHub-Ssnrgz-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ssnrgz)
 [![Email](https://img.shields.io/badge/Email-svvlnrgz%40gmail.com-4f46e5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:svvlnrgz@gmail.com)
 
@@ -14,9 +15,20 @@
 
 ### About Me / Hakkımda
 
-**EN:** Engineer focused on **autonomous vehicles**, **3D LiDAR perception pipelines (ROS 2 Humble & PCL)**, **real-time computer vision (YOLOv11, OpenCV)**, and **modern web applications**. I enjoy designing modular, low-latency robotics software in C++ and Python alongside clean web tools.
+**EN:** Computer Engineering student at Konya Technical University, focusing on unmanned systems and AI. I build real-time autonomous-driving software with ROS 1/ROS 2, SLAM, sensor fusion (LiDAR, camera, IMU, EKF) and deep-learning perception, validating it in Gazebo before it runs on the vehicle. With the RACLAB SIGUN team I won **2nd place in Türkiye** and the **Most Original Software Award** at TEKNOFEST 2025 Robotaxi.
 
-**TR:** **Otonom araçlar**, **3B LiDAR algılama boru hatları (ROS 2 Humble & PCL)**, **gerçek zamanlı bilgisayarlı görü (YOLOv11, OpenCV)** ve **modern web uygulamaları** üzerine çalışan mühendis. C++ ve Python ile modüler, düşük gecikmeli robotik yazılımları ve modern web arayüzleri geliştiriyorum.
+**TR:** İnsansız sistemler ve yapay zeka alanında uzmanlaşmayı hedefleyen, Konya Teknik Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. ROS 1/ROS 2, SLAM, sensör füzyonu (LiDAR, kamera, IMU, EKF) ve derin öğrenme tabanlı algılama ile gerçek zamanlı otonom sürüş yazılımları geliştiriyor, bunları araca geçmeden önce Gazebo'da doğruluyorum. RACLAB SIGUN takımıyla TEKNOFEST 2025 Robotaksi'de **Türkiye 2.'liği** ve **En Özgün Yazılım Ödülü** kazandık.
+
+---
+
+### Experience & Awards / Deneyim ve Ödüller
+
+| Role / Award | Details / Ayrıntılar |
+| :--- | :--- |
+| 🏆 **TEKNOFEST 2025 Robotaxi — Ready-Vehicle category** (Aug 2025) | 2nd place in Türkiye and Most Original Software Award; first team to complete the course within the rules. / Türkiye 2.'liği ve En Özgün Yazılım Ödülü; parkuru kurallara uygun tamamlayan ilk takım. |
+| **Kapsül RACLAB SIGUN** — AI Software Engineer (2024–2025) | YOLO traffic-sign detection trained on our own camera dataset, LiDAR static/moving obstacle detection, SLAM map optimisation; Gazebo first, then the real vehicle. / Özgün veri setiyle eğitilen YOLO levha tespiti, LiDAR ile sabit/hareketli engel ayrımı, SLAM harita optimizasyonu; önce Gazebo, sonra gerçek araç. |
+| **Mecprom Makina İmalat San. ve Tic. A.Ş.** — Full-stack intern (Jul–Aug 2026) | Flask + PostgreSQL modules and APIs for the MECNET enterprise app, an in-browser DXF/STEP/STL viewer, and the Mecprom Akademi training platform built from scratch. / MECNET için Flask + PostgreSQL modülleri ve API'ler, tarayıcıda DXF/STEP/STL görüntüleyici, sıfırdan Mecprom Akademi eğitim platformu. |
+| 🎓 **Konya Technical University** (2023–present) | B.Sc. Computer Engineering. / Bilgisayar Mühendisliği (Lisans). |
 
 ---
 
@@ -24,7 +36,10 @@
 
 **Robotics, Perception & Systems**
 
+![ROS 1](https://img.shields.io/badge/ROS_1_Noetic-22314E?style=flat-square&logo=ros&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat-square&logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square)
+![SLAM](https://img.shields.io/badge/SLAM-334155?style=flat-square)
 ![Nav2](https://img.shields.io/badge/Nav2-1e3a8a?style=flat-square)
 ![C++](https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
